@@ -54,16 +54,6 @@
       }
     },
     {
-      "description": "bill electronically reproduced 04/16/2025",
-      "date": "2025-04-17",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:55:40Z"
-      }
-    },
-    {
       "description": "reported with recommendation without amendment",
       "date": "2025-04-16",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -78,6 +68,16 @@
     {
       "description": "referred to second reading",
       "date": "2025-04-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:55:40Z"
+      }
+    },
+    {
+      "description": "bill electronically reproduced 04/16/2025",
+      "date": "2025-04-17",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],

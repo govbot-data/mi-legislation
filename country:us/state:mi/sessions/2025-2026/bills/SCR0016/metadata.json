@@ -58,6 +58,28 @@
       "_processing": {
         "log_file_created": "2026-10-15T10:00:35Z"
       }
+    },
+    {
+      "description": "received in House",
+      "date": "2026-11-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:28:49Z"
+      }
+    },
+    {
+      "description": "postponed for the day",
+      "date": "2026-11-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:28:49Z"
+      }
     }
   ],
   "sponsorships": [
@@ -415,7 +437,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-15T10:00:35Z",
+    "logs_latest_update": "2026-11-27T21:28:49Z",
     "text_extraction_latest_update": "2026-10-15T10:03:03.730835Z"
   }
 }

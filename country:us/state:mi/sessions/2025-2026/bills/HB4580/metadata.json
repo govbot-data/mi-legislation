@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 4580",
-  "title": "Appropriations: higher education; appropriations for fiscal year 2025-2026; provide for. Amend secs. 236 & 241 of 1979 PA 94 (MCL 388.1836 & 388.1841).",
+  "title": "Appropriations: higher education; appropriations for fiscal year 2025-2026; provide for. Amends secs. 236 & 241 of 1979 PA 94 (MCL 388.1836 & 388.1841).",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -332,6 +332,14 @@
     {
       "publication": "Michigan Compiled Laws",
       "citation": "MCL 388.1836",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 388.1841",
       "citation_type": "proposed",
       "effective": null,
       "expires": null,

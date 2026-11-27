@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 5246",
-  "title": "Property tax: classification; parcels used to cultivate marihuana; classify as commercial real property under the general property tax act. Amend sec. 34c of 1893 PA 206 (MCL 211.34c).",
+  "title": "Property tax: classification; parcels used to cultivate marihuana; classify as commercial real property under the general property tax act. Amends sec. 34c of 1893 PA 206 (MCL 211.34c).",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"

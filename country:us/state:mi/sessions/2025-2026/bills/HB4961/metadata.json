@@ -266,23 +266,17 @@
     },
     {
       "description": "RULES SUSPENDED",
-      "date": "2025-10-03",
+      "date": "2025-10-02",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:55:38Z"
-      }
+      "related_entities": []
     },
     {
       "description": "PLACED ON IMMEDIATE PASSAGE",
-      "date": "2025-10-03",
+      "date": "2025-10-02",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:55:38Z"
-      }
+      "related_entities": []
     },
     {
       "description": "AMENDMENT(S) DEFEATED",
@@ -359,13 +353,23 @@
       }
     },
     {
-      "description": "Senate amendment(s) concurred in Roll Call #248 Yeas 102 Nays 7 Excused 0 Not Voting 1",
+      "description": "Senate amendment(s) concurred in",
       "date": "2025-10-03",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-21T18:55:38Z"
+        "log_file_created": "2026-11-27T21:28:48Z"
+      }
+    },
+    {
+      "description": "roll call Roll Call #248 Yeas 102 Nays 7 Excused 0 Not Voting 1",
+      "date": "2025-10-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T21:28:48Z"
       }
     },
     {
@@ -589,7 +593,7 @@
       "note": "Revised Summary as Enrolled/Enacted Version (10/29/2025)",
       "links": [
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-4180-1JTR3CS2.pdf",
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-4180-RKCTL62W.pdf",
           "media_type": "application/pdf"
         }
       ],
@@ -637,7 +641,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:55:38Z",
+    "logs_latest_update": "2026-11-27T21:28:48Z",
     "text_extraction_latest_update": "2026-07-21T19:13:07.038544Z"
   }
 }

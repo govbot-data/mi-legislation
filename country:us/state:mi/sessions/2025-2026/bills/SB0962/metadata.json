@@ -48,14 +48,11 @@
       }
     },
     {
-      "description": "SENATE CO-SPONSOR(S) NAMED: JEREMY MOSS",
-      "date": "2026-05-19",
+      "description": "SENATE CO-SPONSOR(S) NAMED: MALLORY MCMORROW",
+      "date": "2026-05-20",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:55:36Z"
-      }
+      "related_entities": []
     },
     {
       "description": "REPORTED FAVORABLY WITHOUT AMENDMENT 5/20/2026",

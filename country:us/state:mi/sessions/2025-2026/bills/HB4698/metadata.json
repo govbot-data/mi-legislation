@@ -55,8 +55,8 @@
       }
     },
     {
-      "description": "bill electronically reproduced 06/26/2025",
-      "date": "2025-07-01",
+      "description": "per Rule 40 referred to Committee on Election Integrity",
+      "date": "2025-06-26",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
@@ -65,8 +65,8 @@
       }
     },
     {
-      "description": "per Rule 40 referred to Committee on Election Integrity",
-      "date": "2025-06-26",
+      "description": "bill electronically reproduced 06/26/2025",
+      "date": "2025-07-01",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],

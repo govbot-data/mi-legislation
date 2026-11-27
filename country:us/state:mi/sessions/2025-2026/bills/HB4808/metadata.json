@@ -438,7 +438,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-HCVBS-4808-00C717.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -449,7 +449,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-HCVBS-4808-00D418.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -460,7 +460,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-HCVBS-4808-0D2819.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -471,7 +471,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-HCVBS-4808-0J1720.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -482,7 +482,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-HCVBH-4808-0T3324.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -493,7 +493,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-HCVBH-4808-0Q2327.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -607,6 +607,21 @@
       "classification": ""
     },
     {
+      "note": "ANALYSIS AS ENACTED (Date Completed: 9-1-26)",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/Senate/pdf/2025-SFA-0418-N.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/Senate/htm/2025-SFA-0418-N.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Summary as Introduced (10/29/2025)",
       "links": [
         {
@@ -633,6 +648,17 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-4808-0KTZS8C3.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Summary as Enacted (8/11/2026)",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-4808-Q702JXWV.pdf",
           "media_type": "application/pdf"
         }
       ],

@@ -16,11 +16,11 @@
   ],
   "actions": [
     {
-      "description": "introduced by Representative Rep. Matt Hall",
+      "description": "adopted by unanimous standing vote",
       "date": "2026-09-22",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "introduction"
+        "passage"
       ],
       "related_entities": [],
       "_processing": {
@@ -28,11 +28,11 @@
       }
     },
     {
-      "description": "adopted by unanimous standing vote",
+      "description": "introduced by the Speaker on behalf of the entire membership",
       "date": "2026-09-22",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "passage"
+        "introduction"
       ],
       "related_entities": [],
       "_processing": {

@@ -52,10 +52,12 @@
       }
     },
     {
-      "description": "REASSIGNED TO COMMITTEE ON APPROPRIATIONS",
+      "description": "REFERRED TO COMMITTEE ON APPROPRIATIONS",
       "date": "2026-04-14",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "referral-committee"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-21T18:55:34Z"
@@ -215,7 +217,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2026-SCVBS-0875-00B76.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -226,7 +228,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2026-SCVBS-0875-0B738.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -237,7 +239,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2026-SCVBS-0875-00C710.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -248,7 +250,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2026-SCVBS-0875-00D411.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -259,7 +261,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2026-SCVBS-0875-0D2812.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",

@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6334",
-  "title": "Education: teachers and administrators; educational requirements for superintendents and principals; modify.",
+  "title": "Education: teachers and administrators; educational requirements for superintendents and principals; modify. Amends sec. 1536 of 1976 PA 451 (MCL 380.1536).",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -93,7 +93,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 380.1536",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6334",

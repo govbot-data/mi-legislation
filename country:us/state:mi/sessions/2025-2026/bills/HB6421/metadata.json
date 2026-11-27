@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6421",
-  "title": "Law enforcement: other; eligible criteria for recruits; modify.",
+  "title": "Law enforcement: other; eligible criteria for recruits; modify. Amends secs. 9, 9b, 9c & 9d of 1965 PA 203 (MCL 28.609 et seq.).",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -215,7 +215,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 28.609",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6421",

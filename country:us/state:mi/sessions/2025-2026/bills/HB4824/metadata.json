@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 4824",
-  "title": "Liquor: other; definition of brand; modify. Amends secs. 105 & 1115 of 1998 PA 58 (MCL 436.1105  436.2115) & adds sec. 604.  TIE BAR WITH: HB 4823'25",
+  "title": "Liquor: other; definition of brand; modify. Amends secs. 105 & 1115 of 1998 PA 58 (MCL 436.1105  436.2115) & adds sec. 604.",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -558,7 +558,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-HCVBH-4824-0N297.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -569,7 +569,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-HCVBH-4824-0O3310.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -580,7 +580,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-HCVBS-4824-00C721.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -591,7 +591,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-HCVBS-4824-00D422.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -602,7 +602,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-HCVBS-4824-0D2823.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -613,7 +613,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-HCVBH-4824-0T3330.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -624,7 +624,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-HCVBH-4824-0Q2333.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -756,10 +756,10 @@
       "classification": ""
     },
     {
-      "note": "Summary as Enrolled (7/7/2026)",
+      "note": "Summary as Enrolled/Enacted Version (7/7/2026)",
       "links": [
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-4824-XJVDPGY5.pdf",
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-4824-YGSCH8FJ.pdf",
           "media_type": "application/pdf"
         }
       ],

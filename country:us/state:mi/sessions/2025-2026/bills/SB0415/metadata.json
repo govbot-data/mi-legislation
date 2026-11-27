@@ -423,7 +423,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-SCVBH-0415-0O3320.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -434,7 +434,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-SCVBS-0415-0F1327.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -445,7 +445,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-SCVBS-0415-0G2530.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -589,10 +589,10 @@
       "classification": ""
     },
     {
-      "note": "Summary as Enrolled (7/15/2026)",
+      "note": "Summary as Enrolled/Enacted Version (7/15/2026)",
       "links": [
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-0415-5KZ1SL9F.pdf",
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-0415-W5J9SN6T.pdf",
           "media_type": "application/pdf"
         }
       ],

@@ -861,14 +861,14 @@
       "classification": ""
     },
     {
-      "note": "House Enrolled Bill",
+      "note": "Public Act",
       "links": [
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/House/pdf/2025-HNB-4599.pdf",
+          "url": "https://legislature.mi.gov/documents/2025-2026/publicact/pdf/2026-PA-0110.pdf",
           "media_type": "application/pdf"
         },
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/House/htm/2025-HNB-4599.htm",
+          "url": "https://legislature.mi.gov/documents/2025-2026/publicact/htm/2026-PA-0110.htm",
           "media_type": "text/html"
         }
       ],
@@ -919,10 +919,10 @@
       "classification": ""
     },
     {
-      "note": "Summary as Reported from Committee (09/09/2025)",
+      "note": "Summary as Reported from Committee/Enacted Version (9/9/2025)",
       "links": [
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-4598-KG471NWJ.pdf",
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-4598-DTQLRGH2.pdf",
           "media_type": "application/pdf"
         }
       ],

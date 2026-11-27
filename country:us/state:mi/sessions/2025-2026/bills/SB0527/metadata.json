@@ -1,13 +1,13 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "SB 0527",
-  "title": "Civil procedure: foreclosure; public sale of property being foreclosed by advertisement; allow to be held virtually. Amends secs. 3208 & 3212 of 1961 PA 236 (MCL 600.3208 & 600.3212).",
+  "title": "Courts: funding; allocation of certain fees and distributions from the juror compensation reimbursement fund; modify. Amends secs. 151d & 321 of 1961 PA 236 (MCL 600.151d & 600.321).",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [
-    "Civil procedure: foreclosure"
+    "Courts: funding"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -379,7 +379,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-SCVBS-0527-00C77.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -390,7 +390,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-SCVBS-0527-00D48.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -401,7 +401,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-SCVBS-0527-0D289.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -453,14 +453,14 @@
       "classification": ""
     },
     {
-      "note": "Senate Enrolled Bill",
+      "note": "Public Act",
       "links": [
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/Senate/pdf/2025-SNB-0527.pdf",
+          "url": "https://legislature.mi.gov/documents/2025-2026/publicact/pdf/2026-PA-0101.pdf",
           "media_type": "application/pdf"
         },
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/Senate/htm/2025-SNB-0527.htm",
+          "url": "https://legislature.mi.gov/documents/2025-2026/publicact/htm/2026-PA-0101.htm",
           "media_type": "text/html"
         }
       ],
@@ -500,10 +500,10 @@
       "classification": ""
     },
     {
-      "note": "Summary as Passed by the Senate (8/24/2026)",
+      "note": "Summary as Passed by the Senate/Enacted Version (8/24/2026)",
       "links": [
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-0527-Y2RNKT8X.pdf",
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-0527-QS6837F5.pdf",
           "media_type": "application/pdf"
         }
       ],
@@ -522,7 +522,7 @@
     },
     {
       "publication": "Michigan Compiled Laws",
-      "citation": "MCL 600.3208",
+      "citation": "MCL 600.151d",
       "citation_type": "proposed",
       "effective": null,
       "expires": null,
@@ -530,7 +530,7 @@
     },
     {
       "publication": "Michigan Compiled Laws",
-      "citation": "MCL 600.3212",
+      "citation": "MCL 600.321",
       "citation_type": "proposed",
       "effective": null,
       "expires": null,

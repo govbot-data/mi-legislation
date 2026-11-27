@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6303",
-  "title": "Construction: code; code requirement to use air tightness testing to test a commercial building's building envelope; prohibit.  TIE BAR WITH: HB 6304'26",
+  "title": "Construction: code; code requirement to use air tightness testing to test a commercial building's building envelope; prohibit. Amends 1972 PA 230 (MCL 125.1501 - 125.1531) by adding sec. 4j.   TIE BAR WITH: HB 6304'26",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -125,7 +125,24 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 125.1501",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 125.1531",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6303",

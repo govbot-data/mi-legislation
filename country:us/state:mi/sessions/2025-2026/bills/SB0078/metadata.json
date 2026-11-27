@@ -43,13 +43,10 @@
     },
     {
       "description": "SENATE CO-SPONSOR(S) NAMED: EDWARD MCBROOM",
-      "date": "2025-02-19",
+      "date": "2026-06-30",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:55:40Z"
-      }
+      "related_entities": []
     },
     {
       "description": "REPORTED FAVORABLY WITHOUT AMENDMENT 5/1/2025",
@@ -99,15 +96,12 @@
     },
     {
       "description": "PASSED ROLL CALL # 139 YEAS 23 NAYS 11 EXCUSED 3 NOT VOTING 0",
-      "date": "2025-05-20",
+      "date": "2025-05-21",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "passage"
       ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:55:40Z"
-      }
+      "related_entities": []
     },
     {
       "description": "received on 05/20/2025",

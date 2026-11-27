@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6285",
-  "title": "Weapons: firearms; regulations regarding silencers, shotguns, and short-barreled rifles; eliminate. Amends secs. 222, 224 & 231 of 1931 PA 328 (MCL 750.222 et seq.) & repeals sec. 224b of 1931 PA 328 (MCL 750.24b).",
+  "title": "Weapons: firearms; regulations regarding silencers, shotguns, and short-barreled rifles; eliminate. Amends secs. 222, 224 & 231 of 1931 PA 328 (MCL 750.222 et seq.) & repeals sec. 224b of 1931 PA 328 (MCL 750.224b).",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -208,7 +208,7 @@
     },
     {
       "publication": "Michigan Compiled Laws",
-      "citation": "MCL 750.24b",
+      "citation": "MCL 750.224b",
       "citation_type": "proposed",
       "effective": null,
       "expires": null,

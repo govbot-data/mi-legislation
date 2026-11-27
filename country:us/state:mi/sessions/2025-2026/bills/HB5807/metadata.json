@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 5807",
-  "title": "Insurance: other; housing opportunity credits against the retaliatory tax; provide for. Amends secs. 476a & 476b of 1956 PA 218 (MCL 500.476a & 500.476b).   TIE BAR WITH: HB 5805'26,  HB 5806'26",
+  "title": "Insurance: other; housing opportunity tax credits against the retaliatory tax; provide for. Amends secs. 476a & 476b of 1956 PA 218 (MCL 500.476a & 500.476b).   TIE BAR WITH: HB 5805'26,  HB 5806'26",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -453,35 +453,26 @@
     },
     {
       "description": "approved by the Governor 07/21/2026 02:00 PM",
-      "date": "2026-07-21",
+      "date": "2026-07-29",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
         "executive-signature"
       ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-26T14:23:57Z"
-      }
+      "related_entities": []
     },
     {
       "description": "filed with Secretary of State 07/21/2026 02:40 PM",
-      "date": "2026-07-21",
+      "date": "2026-07-29",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-26T14:23:57Z"
-      }
+      "related_entities": []
     },
     {
       "description": "assigned PA 31'26 with immediate effect",
-      "date": "2026-07-21",
+      "date": "2026-07-29",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-26T14:23:57Z"
-      }
+      "related_entities": []
     }
   ],
   "sponsorships": [
@@ -517,7 +508,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2026-HCVBH-5807-0N295.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -528,7 +519,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2026-HCVBH-5807-0O338.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -539,7 +530,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2026-HCVBH-5807-0O339.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -550,7 +541,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2026-HCVBS-5807-00C718.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -561,7 +552,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2026-HCVBS-5807-00D419.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -572,7 +563,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2026-HCVBS-5807-0D2820.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -583,7 +574,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2026-HCVBH-5807-0T3031.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -594,7 +585,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2026-HCVBH-5807-0T3236.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -605,7 +596,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2026-HCVBH-5807-0Q2339.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -672,14 +663,14 @@
       "classification": ""
     },
     {
-      "note": "House Enrolled Bill",
+      "note": "Public Act",
       "links": [
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/House/pdf/2026-HNB-5807.pdf",
+          "url": "https://legislature.mi.gov/documents/2025-2026/publicact/pdf/2026-PA-0031.pdf",
           "media_type": "application/pdf"
         },
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/House/htm/2026-HNB-5807.htm",
+          "url": "https://legislature.mi.gov/documents/2025-2026/publicact/htm/2026-PA-0031.htm",
           "media_type": "text/html"
         }
       ],
@@ -697,6 +688,21 @@
         },
         {
           "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/Senate/htm/2026-SFA-5805-L.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "ANALYSIS AS ENACTED (Date Completed: 8-31-26)",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/Senate/pdf/2026-SFA-0966-N.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/Senate/htm/2026-SFA-0966-N.htm",
           "media_type": "text/html"
         }
       ],
@@ -748,10 +754,10 @@
       "classification": ""
     },
     {
-      "note": "Summary as Enrolled (7/6/2026)",
+      "note": "Summary as Enrolled/Enacted Version (7/6/2026)",
       "links": [
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2026-HLA-0966-LGQKWHVB.pdf",
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2026-HLA-0966-RK916J2V.pdf",
           "media_type": "application/pdf"
         }
       ],

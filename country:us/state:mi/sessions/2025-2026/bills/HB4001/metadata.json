@@ -515,7 +515,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-HCVBH-4001-0N295.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -526,7 +526,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-HCVBH-4001-0O338.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -591,14 +591,6 @@
     {
       "publication": "Michigan Compiled Laws",
       "citation": "MCL 408.414",
-      "citation_type": "proposed",
-      "effective": null,
-      "expires": null,
-      "url": null
-    },
-    {
-      "publication": "Michigan Compiled Laws",
-      "citation": "MCL 408.414b",
       "citation_type": "proposed",
       "effective": null,
       "expires": null,

@@ -54,14 +54,11 @@
       }
     },
     {
-      "description": "joint resolution electronically reproduced 08/25/2026",
-      "date": "2026-08-11",
+      "description": "joint resolution electronically reproduced 08/11/2026",
+      "date": "2026-08-25",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-12T07:01:53Z"
-      }
+      "related_entities": []
     }
   ],
   "sponsorships": [

@@ -271,35 +271,26 @@
     },
     {
       "description": "approved by the Governor 07/21/2026 02:44 PM",
-      "date": "2026-07-22",
+      "date": "2026-07-29",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
         "executive-signature"
       ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-26T15:26:11Z"
-      }
+      "related_entities": []
     },
     {
       "description": "filed with Secretary of State 07/22/2026 10:46 AM",
-      "date": "2026-07-22",
+      "date": "2026-07-29",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-26T15:26:11Z"
-      }
+      "related_entities": []
     },
     {
       "description": "assigned PA 41'26",
-      "date": "2026-07-22",
+      "date": "2026-07-29",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-26T15:26:11Z"
-      }
+      "related_entities": []
     }
   ],
   "sponsorships": [
@@ -617,10 +608,10 @@
       "classification": ""
     },
     {
-      "note": "Summary as Reported from Committee/Enrolled Version (05/07/2025)",
+      "note": "Summary as Reported From Committee/Enacted Version (5/7/2025)",
       "links": [
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-4072-GKB1J0N3.pdf",
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-4072-X26BRMFV.pdf",
           "media_type": "application/pdf"
         }
       ],

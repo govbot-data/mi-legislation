@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6162",
-  "title": "Marihuana: other; marihuana plant waste; allow for the transportation and disposal of. Amends secs. 3, 8, 10 & 14 of 2018 IL 1 (MCL 333.7953 et. seq.).",
+  "title": "Marihuana: other; marihuana plant waste; allow for the transportation and disposal of. Amends secs. 3, 8, 10 & 14 of 2018 IL 1 (MCL 333.27953 et seq.).",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -241,7 +241,7 @@
   "citations": [
     {
       "publication": "Michigan Compiled Laws",
-      "citation": "MCL 333.7953",
+      "citation": "MCL 333.27953",
       "citation_type": "proposed",
       "effective": null,
       "expires": null,

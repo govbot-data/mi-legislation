@@ -323,35 +323,26 @@
     },
     {
       "description": "approved by the Governor 07/21/2026 01:52 PM",
-      "date": "2026-07-21",
+      "date": "2026-07-29",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
         "executive-signature"
       ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-26T14:23:57Z"
-      }
+      "related_entities": []
     },
     {
       "description": "filed with Secretary of State 07/21/2026 02:32 PM",
-      "date": "2026-07-21",
+      "date": "2026-07-29",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-26T14:23:57Z"
-      }
+      "related_entities": []
     },
     {
       "description": "assigned PA 27'26 with immediate effect",
-      "date": "2026-07-21",
+      "date": "2026-07-29",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-26T14:23:57Z"
-      }
+      "related_entities": []
     }
   ],
   "sponsorships": [
@@ -435,7 +426,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2026-HCVBH-5646-0N295.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -446,7 +437,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2026-HCVBH-5646-0O338.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -513,14 +504,14 @@
       "classification": ""
     },
     {
-      "note": "House Enrolled Bill",
+      "note": "Public Act",
       "links": [
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/House/pdf/2026-HNB-5646.pdf",
+          "url": "https://legislature.mi.gov/documents/2025-2026/publicact/pdf/2026-PA-0027.pdf",
           "media_type": "application/pdf"
         },
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/House/htm/2026-HNB-5646.htm",
+          "url": "https://legislature.mi.gov/documents/2025-2026/publicact/htm/2026-PA-0027.htm",
           "media_type": "text/html"
         }
       ],
@@ -567,10 +558,10 @@
       "classification": ""
     },
     {
-      "note": "Summary as Reported from Committee/Enrolled Version (6/18/2026)",
+      "note": "Summary as Reported from Committee/Enacted Version (6/18/2026)",
       "links": [
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2026-HLA-5646-VD8GKTPQ.pdf",
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2026-HLA-5646-SLYTKV8H.pdf",
           "media_type": "application/pdf"
         }
       ],

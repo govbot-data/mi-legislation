@@ -266,13 +266,23 @@
       }
     },
     {
-      "description": "Senate amendment(s) concurred in Roll Call #372 Yeas 101 Nays 2 Excused 0 Not Voting 7",
+      "description": "Senate amendment(s) concurred in",
       "date": "2026-09-22",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-23T10:35:21Z"
+        "log_file_created": "2026-11-27T20:51:27Z"
+      }
+    },
+    {
+      "description": "roll call Roll Call #372 Yeas 101 Nays 2 Excused 0 Not Voting 7",
+      "date": "2026-09-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-27T20:51:27Z"
       }
     },
     {
@@ -403,14 +413,14 @@
       "classification": ""
     },
     {
-      "note": "House Enrolled Bill",
+      "note": "Public Act",
       "links": [
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/House/pdf/2025-HNB-4135.pdf",
+          "url": "https://legislature.mi.gov/documents/2025-2026/publicact/pdf/2026-PA-0106.pdf",
           "media_type": "application/pdf"
         },
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/House/htm/2025-HNB-4135.htm",
+          "url": "https://legislature.mi.gov/documents/2025-2026/publicact/htm/2026-PA-0106.htm",
           "media_type": "text/html"
         }
       ],
@@ -485,7 +495,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-07T15:25:29Z",
+    "logs_latest_update": "2026-11-27T20:51:27Z",
     "text_extraction_latest_update": "2026-10-07T15:26:46.261259Z"
   }
 }

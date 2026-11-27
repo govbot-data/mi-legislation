@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6177",
-  "title": "Financial institutions: mortgage brokers and lenders; residential mortgage licensing and supervision act; establish. Creates new act.",
+  "title": "Financial institutions: mortgage brokers and lenders; residential mortgage licensing and supervision act; establish. Creates new act & repeals (See bill).",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -92,7 +92,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Revised Summary as Introduced (9/22/2026)",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2026-HLA-6177-DYH19Q0G.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {

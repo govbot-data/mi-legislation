@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6291",
-  "title": "Higher education: financial aid; medical education debt stabilization for students program; establish.",
+  "title": "Higher education: financial aid; medical education debt stabilization for students program; establish. Amends sec. 4 of 1975 PA 222 (MCL 390.1154) & adds sec. 4b.",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -246,7 +246,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 390.1154",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6291",

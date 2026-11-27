@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 5482",
-  "title": "State agencies (existing): generally; plans to correct audit recommendations; require notification to the legislature if the executive branch fails to prepare. Amends secs. 462 & 487 of 1984 PA 431 (MCL 18.1462 & 18.1487).",
+  "title": "State agencies (existing): generally; plans to correct audit recommendations; require notification to the legislature if the executive branch fails to prepare. Amends sec. 242 of 1984 PA 431 (MCL 18.1242).",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -413,7 +413,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2026-HCVBH-5482-0O339.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -480,14 +480,14 @@
       "classification": ""
     },
     {
-      "note": "House Enrolled Bill",
+      "note": "Public Act",
       "links": [
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/House/pdf/2026-HNB-5482.pdf",
+          "url": "https://legislature.mi.gov/documents/2025-2026/publicact/pdf/2026-PA-0095.pdf",
           "media_type": "application/pdf"
         },
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/House/htm/2026-HNB-5482.htm",
+          "url": "https://legislature.mi.gov/documents/2025-2026/publicact/htm/2026-PA-0095.htm",
           "media_type": "text/html"
         }
       ],
@@ -512,10 +512,10 @@
       "classification": ""
     },
     {
-      "note": "Summary as Passed by the Senate (9/9/2026)",
+      "note": "Summary as Passed by the Senate/Enacted Version (9/9/2026)",
       "links": [
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2026-HLA-5482-8R7YV13K.pdf",
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2026-HLA-5482-YK3F5XV6.pdf",
           "media_type": "application/pdf"
         }
       ],
@@ -534,15 +534,7 @@
     },
     {
       "publication": "Michigan Compiled Laws",
-      "citation": "MCL 18.1462",
-      "citation_type": "proposed",
-      "effective": null,
-      "expires": null,
-      "url": null
-    },
-    {
-      "publication": "Michigan Compiled Laws",
-      "citation": "MCL 18.1487",
+      "citation": "MCL 18.1242",
       "citation_type": "proposed",
       "effective": null,
       "expires": null,

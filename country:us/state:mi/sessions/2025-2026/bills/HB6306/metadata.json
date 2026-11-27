@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6306",
-  "title": "Consumer protection: other; applicability and enforcement of consumer protection act; expand.",
+  "title": "Consumer protection: other; applicability and enforcement of consumer protection act; expand. Amends title & secs. 2, 5 & 10 of 1976 PA 331 (MCL 445.902 et seq.) & adds secs. 5a & 21a.",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -169,7 +169,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 445.902",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6306",

@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 4805",
-  "title": "Children: other; rolling average amount for disbursement under the children\u2019s trust fund; increase. Amends sec. 1 of 1982 PA 249 (MCL 21.171).",
+  "title": "Children: other; rolling average amount for disbursement under the children's trust fund; increase. Amends sec. 1 of 1982 PA 249 (MCL 21.171).   TIE BAR WITH: SB 0418'25,  SB 0421'25,  HB 4808'25",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -389,7 +389,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-HCVBS-4805-0J1718.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -400,7 +400,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-HCVBH-4805-0T2921.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -411,7 +411,7 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-HCVBH-4805-0Q2324.pdf",
-          "media_type": "application/pdf"
+          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -478,14 +478,14 @@
       "classification": ""
     },
     {
-      "note": "Public Act",
+      "note": "House Enrolled Bill",
       "links": [
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/publicact/pdf/2026-PA-0062.pdf",
+          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/House/pdf/2025-HNB-4805.pdf",
           "media_type": "application/pdf"
         },
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/publicact/htm/2026-PA-0062.htm",
+          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/House/htm/2025-HNB-4805.htm",
           "media_type": "text/html"
         }
       ],
@@ -525,6 +525,21 @@
       "classification": ""
     },
     {
+      "note": "ANALYSIS AS ENACTED (Date Completed: 9-1-26)",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/Senate/pdf/2025-SFA-0418-N.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/Senate/htm/2025-SFA-0418-N.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Summary as Introduced (10/29/2025)",
       "links": [
         {
@@ -547,10 +562,10 @@
       "classification": ""
     },
     {
-      "note": "Summary as Enrolled (7/6/2026)",
+      "note": "Summary as Enrolled/Enacted Version (7/6/2026)",
       "links": [
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-4805-TDJF85VN.pdf",
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-4805-VGH15Y63.pdf",
           "media_type": "application/pdf"
         }
       ],

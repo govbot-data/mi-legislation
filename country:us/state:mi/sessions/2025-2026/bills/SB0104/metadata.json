@@ -43,12 +43,10 @@
       }
     },
     {
-      "description": "INTRODUCED BY SENATOR JOHN DAMOOSE",
+      "description": "SENATE CO-SPONSOR(S) NAMED: JOHN DAMOOSE",
       "date": "2025-03-05",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "introduction"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-21T18:55:38Z"

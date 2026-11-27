@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "SB 1194",
-  "title": "Traffic control: traffic regulation; passengers riding in the open bed or cargo area of a pickup truck; allow. Repeals sec. 682b of 1949 PA 300 (MCL 257.682b). Sec. 682b of 1949 PA 300 (MCL 257.682b).",
+  "title": "Traffic control: traffic regulation; passengers riding in the open bed or cargo area of a pickup truck; allow. Repeals sec. 682b of 1949 PA 300 (MCL 257.682b).",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -73,14 +73,6 @@
   ],
   "documents": [],
   "citations": [
-    {
-      "publication": "Michigan Compiled Laws",
-      "citation": "MCL 257.682b",
-      "citation_type": "proposed",
-      "effective": null,
-      "expires": null,
-      "url": null
-    },
     {
       "publication": "Michigan Compiled Laws",
       "citation": "MCL 257.682b",

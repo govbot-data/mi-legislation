@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6167",
-  "title": "Animals: pet shops; inspection and licensure of certain pet facilities; require. Amends title & secs 1, 2, 3, 4, 5, 5a, 6, 7, 8, 9, 9b, 9c, & 10 of 1969 PA 287 (MCL 257.331 et. seq.) by adding sec 7a & repeals sec. 9d of 1969 PA 287 (MCL 287.339d).",
+  "title": "Animals: pet shops; inspection and licensure of certain pet facilities; require. Amends title & secs. 1, 2, 3, 4, 5, 5a, 6, 7, 8, 9, 9b, 9c, & 10 of 1969 PA 287 (MCL 287.331 et seq.) & adds sec. 7a & repeals sec. 9d of 1969 PA 287 (MCL 287.339d).",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -145,7 +145,7 @@
   "citations": [
     {
       "publication": "Michigan Compiled Laws",
-      "citation": "MCL 257.331",
+      "citation": "MCL 287.331",
       "citation_type": "proposed",
       "effective": null,
       "expires": null,

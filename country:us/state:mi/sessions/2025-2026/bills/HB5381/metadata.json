@@ -143,27 +143,19 @@
     },
     {
       "description": "PASSED BY HOUSE WITH IMMEDIATE EFFECT",
-      "date": "2026-03-10",
+      "date": "2026-03-17",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "passage"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:55:36Z"
-      }
+      "classification": [],
+      "related_entities": []
     },
     {
       "description": "REFERRED TO COMMITTEE ON FINANCE, INSURANCE, AND CONSUMER PROTECTION",
-      "date": "2026-03-10",
+      "date": "2026-03-17",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "referral-committee"
       ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:55:36Z"
-      }
+      "related_entities": []
     }
   ],
   "sponsorships": [

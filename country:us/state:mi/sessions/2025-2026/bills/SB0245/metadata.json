@@ -42,6 +42,16 @@
       }
     },
     {
+      "description": "SENATE CO-SPONSOR(S) NAMED: ROSEMARY BAYER",
+      "date": "2025-09-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:55:38Z"
+      }
+    },
+    {
       "description": "REPORTED FAVORABLY WITHOUT AMENDMENT 6/17/2026",
       "date": "2026-06-18",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -60,16 +70,6 @@
       "classification": [
         "referral-committee"
       ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:55:38Z"
-      }
-    },
-    {
-      "description": "SENATE CO-SPONSOR(S) NAMED: ROSEMARY BAYER",
-      "date": "2025-09-18",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-21T18:55:38Z"

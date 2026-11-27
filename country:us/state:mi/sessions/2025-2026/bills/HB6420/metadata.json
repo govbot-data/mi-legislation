@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6420",
-  "title": "Employment security: claimants; weather conditions as a reason to extend a waiver of certain job search requirements; include.",
+  "title": "Employment security: claimants; weather conditions as a reason to extend a waiver of certain job search requirements; include. Amends sec. 28 of 1936 (Ex Sess) PA 1 (MCL 421.28).",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -158,7 +158,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 421.28",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6420",

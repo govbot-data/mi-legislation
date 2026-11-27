@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6301",
-  "title": "Courts: other; failure to appear reporting requirements; mandate, and require court to publish certain public information related to warrants.",
+  "title": "Courts: other; failure to appear reporting requirements; mandate, and require court to publish certain public information related to warrants. Amends 1927 PA 175 (MCL 760.1 - 777.69) by adding sec. 3a to ch. IV.",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -96,7 +96,24 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 760.1",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 777.69",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6301",

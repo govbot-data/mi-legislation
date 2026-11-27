@@ -1,13 +1,13 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6340",
-  "title": "Vehicles: bicycles; use of class 2 e-bikes on public sidewalks; prohibit.",
+  "title": "Vehicles: electric vehicles; electric moped and electric motorcycle; regulate. Amends secs. 31, 32b & 662a of 1949 PA 300 (MCL 257.31 et seq.).",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [
-    "Vehicles: bicycles"
+    "Vehicles: electric vehicles"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -141,7 +141,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 257.31",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6340",

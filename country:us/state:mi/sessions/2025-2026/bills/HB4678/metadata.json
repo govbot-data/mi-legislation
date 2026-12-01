@@ -292,6 +292,46 @@
       "_processing": {
         "log_file_created": "2026-10-02T12:20:43Z"
       }
+    },
+    {
+      "description": "Senate substitute (S-1) concurred in",
+      "date": "2026-12-01",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-01T23:31:40Z"
+      }
+    },
+    {
+      "description": "roll call Roll Call #381 Yeas 95 Nays 3 Excused 0 Not Voting 12",
+      "date": "2026-12-01",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-01T23:31:40Z"
+      }
+    },
+    {
+      "description": "full title agreed to",
+      "date": "2026-12-01",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-01T23:31:40Z"
+      }
+    },
+    {
+      "description": "bill ordered enrolled",
+      "date": "2026-12-01",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-01T23:31:40Z"
+      }
     }
   ],
   "sponsorships": [
@@ -397,6 +437,17 @@
       "classification": ""
     },
     {
+      "note": "Substitute (S-1) - 7",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-HCVBH-4678-0Q2327.pdf",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "House Introduced Bill",
       "links": [
         {
@@ -435,6 +486,21 @@
         },
         {
           "url": "https://legislature.mi.gov/documents/2025-2026/billengrossed/House/htm/2025-HEBS-4678.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Concurred Bill",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billconcurred/House/pdf/2025-HCB-4678.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billconcurred/House/htm/2025-HCB-4678.htm",
           "media_type": "text/html"
         }
       ],
@@ -500,10 +566,21 @@
       "classification": ""
     },
     {
-      "note": "Summary as Reported from Committee (01/16/2026)",
+      "note": "Summary as Reported from Committee (1/16/2026)",
       "links": [
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-4678-1H6R758Q.pdf",
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-4678-RXBMG5TD.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Summary as Passed by the Senate (12/1/2026)",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-4678-ZFLJRMPV.pdf",
           "media_type": "application/pdf"
         }
       ],
@@ -543,7 +620,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-02T12:20:43Z",
+    "logs_latest_update": "2026-12-01T23:31:40Z",
     "text_extraction_latest_update": "2026-10-02T12:22:14.491910Z"
   }
 }

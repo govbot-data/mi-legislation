@@ -146,6 +146,28 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:55:34Z"
       }
+    },
+    {
+      "description": "reported with recommendation without amendment",
+      "date": "2026-12-01",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-01T23:31:41Z"
+      }
+    },
+    {
+      "description": "referred to second reading",
+      "date": "2026-12-01",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-01T23:31:41Z"
+      }
     }
   ],
   "sponsorships": [
@@ -293,7 +315,7 @@
       "classification": ""
     },
     {
-      "note": "Revised Summary as Introduced (9/21/2026)",
+      "note": "Revised Summary as Passed by the Senate (9/21/2026)",
       "links": [
         {
           "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2026-HLA-0820-G4F731CQ.pdf",
@@ -328,7 +350,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:55:34Z",
+    "logs_latest_update": "2026-12-01T23:31:41Z",
     "text_extraction_latest_update": "2026-07-21T21:07:10.638171Z"
   }
 }

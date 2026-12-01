@@ -84,6 +84,48 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:55:40Z"
       }
+    },
+    {
+      "description": "read a second time",
+      "date": "2026-12-01",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-01T23:31:41Z"
+      }
+    },
+    {
+      "description": "substitute (H-4) not adopted",
+      "date": "2026-12-01",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-01T23:31:41Z"
+      }
+    },
+    {
+      "description": "substitute (H-6) adopted",
+      "date": "2026-12-01",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-01T23:31:41Z"
+      }
+    },
+    {
+      "description": "placed on third reading",
+      "date": "2026-12-01",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-01T23:31:41Z"
+      }
     }
   ],
   "sponsorships": [
@@ -134,6 +176,28 @@
       "classification": ""
     },
     {
+      "note": "Substitute (H-4) - 2",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-HCVBH-5099-0U628.pdf",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Substitute (H-6)",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-HCVBH-5099-0O339.pdf",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "House Introduced Bill",
       "links": [
         {
@@ -155,6 +219,17 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-5099-8X69WJFV.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Summary of Proposed Substitutes (12/1/2026)",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-5099-1WZC245F.pdf",
           "media_type": "application/pdf"
         }
       ],
@@ -194,7 +269,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:55:40Z",
+    "logs_latest_update": "2026-12-01T23:31:41Z",
     "text_extraction_latest_update": "2026-07-21T19:20:34.004453Z"
   }
 }

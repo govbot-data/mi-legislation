@@ -63,6 +63,28 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:55:38Z"
       }
+    },
+    {
+      "description": "reported with recommendation with substitute (H-2)",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T04:44:11Z"
+      }
+    },
+    {
+      "description": "referred to second reading",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T04:44:11Z"
+      }
     }
   ],
   "sponsorships": [
@@ -77,6 +99,17 @@
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Substitute (H-2)",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/Home/GetObject?objectName=2026-HCVBH-6175-0N295.pdf",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "House Introduced Bill",
       "links": [
@@ -104,6 +137,17 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Summary of Proposed H-2 Substitute (12/1/2026)",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2026-HLA-6175-Y6CH2KZB.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
@@ -121,7 +165,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:55:38Z",
+    "logs_latest_update": "2026-12-03T04:44:11Z",
     "text_extraction_latest_update": "2026-07-22T01:47:41.466378Z"
   }
 }

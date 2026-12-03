@@ -155,6 +155,36 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:55:36Z"
       }
+    },
+    {
+      "description": "rule suspended",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T04:44:11Z"
+      }
+    },
+    {
+      "description": "motion to discharge committee approved",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T04:44:11Z"
+      }
+    },
+    {
+      "description": "placed on second reading",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T04:44:11Z"
+      }
     }
   ],
   "sponsorships": [
@@ -389,7 +419,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-08T16:30:15Z",
+    "logs_latest_update": "2026-12-03T04:44:11Z",
     "text_extraction_latest_update": "2026-10-08T16:32:33.081974Z"
   }
 }

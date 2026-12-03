@@ -124,6 +124,40 @@
       "_processing": {
         "log_file_created": "2026-12-01T23:31:40Z"
       }
+    },
+    {
+      "description": "read a third time",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T04:44:13Z"
+      }
+    },
+    {
+      "description": "passed; given immediate effect Roll Call #393 Yeas 90 Nays 7 Excused 0 Not Voting 13",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T04:44:13Z"
+      }
+    },
+    {
+      "description": "transmitted",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T04:44:13Z"
+      }
     }
   ],
   "sponsorships": [
@@ -163,6 +197,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billengrossed/House/pdf/2026-HEBH-5973.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billengrossed/House/htm/2026-HEBH-5973.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -182,6 +231,17 @@
       "links": [
         {
           "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2026-HLA-5973-M6YQ791D.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Summary of Adopted Substitutes (12/2/2026)",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2026-HLA-5973-LCJVF250.pdf",
           "media_type": "application/pdf"
         }
       ],
@@ -213,7 +273,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-01T23:31:40Z",
+    "logs_latest_update": "2026-12-03T04:44:13Z",
     "text_extraction_latest_update": "2026-12-01T23:33:09.697497Z"
   }
 }

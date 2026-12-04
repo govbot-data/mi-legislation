@@ -95,6 +95,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-04T06:23:28Z"
+    "logs_latest_update": "2026-12-04T06:23:28Z",
+    "text_extraction_latest_update": "2026-12-04T06:25:25.281416Z"
   }
 }

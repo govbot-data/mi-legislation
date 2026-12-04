@@ -36,6 +36,18 @@
       "_processing": {
         "log_file_created": "2026-12-01T23:31:41Z"
       }
+    },
+    {
+      "description": "adopted",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:23:29Z"
+      }
     }
   ],
   "sponsorships": [
@@ -72,6 +84,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "House Adopted Resolution",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/resolutionadopted/House/pdf/2026-HAR-0375.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/resolutionadopted/House/htm/2026-HAR-0375.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -90,7 +117,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-01T23:31:41Z",
+    "logs_latest_update": "2026-12-04T06:23:29Z",
     "text_extraction_latest_update": "2026-12-01T23:33:23.733312Z"
   }
 }

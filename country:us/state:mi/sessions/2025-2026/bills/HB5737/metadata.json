@@ -87,6 +87,28 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:55:35Z"
       }
+    },
+    {
+      "description": "reported with recommendation without amendment",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:23:28Z"
+      }
+    },
+    {
+      "description": "referred to second reading",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:23:28Z"
+      }
     }
   ],
   "sponsorships": [
@@ -170,7 +192,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:55:35Z",
+    "logs_latest_update": "2026-12-04T06:23:28Z",
     "text_extraction_latest_update": "2026-07-22T01:51:42.096254Z"
   }
 }

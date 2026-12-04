@@ -162,6 +162,28 @@
       "_processing": {
         "log_file_created": "2026-12-01T23:31:41Z"
       }
+    },
+    {
+      "description": "PASSED BY HOUSE WITH IMMEDIATE EFFECT",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:23:28Z"
+      }
+    },
+    {
+      "description": "REFERRED TO COMMITTEE ON TRANSPORTATION AND INFRASTRUCTURE",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:23:28Z"
+      }
     }
   ],
   "sponsorships": [
@@ -277,7 +299,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-01T23:31:41Z",
+    "logs_latest_update": "2026-12-04T06:23:28Z",
     "text_extraction_latest_update": "2026-12-01T23:32:55.011831Z"
   }
 }

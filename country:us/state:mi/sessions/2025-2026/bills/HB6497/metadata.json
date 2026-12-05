@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6497",
-  "title": "Health: children; restrictions on parent or guardian access to an examination or treatment involving a minor; prohibit except under certain circumstances.",
+  "title": "Health: children; restrictions on parent or guardian access to an examination or treatment involving a minor; prohibit except under certain circumstances. Amends 1978 PA 368 (MCL 333.1101 - 333.25211) by adding secs. 16279b & 21528.",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -104,7 +104,24 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 333.1101",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 333.25211",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6497",

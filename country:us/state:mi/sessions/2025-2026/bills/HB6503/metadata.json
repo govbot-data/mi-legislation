@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6503",
-  "title": "Corrections: employees; certain annual training for local corrections officers; require.  TIE BAR WITH: HB 6502'26",
+  "title": "Corrections: employees; certain annual training for local corrections officers; require. Amends sec. 11 of 2003 PA 125 (MCL 791.541).  TIE BAR WITH: HB 6502'26",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -142,7 +142,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 791.541",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6503",

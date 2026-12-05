@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6499",
-  "title": "Individual income tax: deductions; deduction for net capital gains from the sale of certain agricultural property and assets; provide for.",
+  "title": "Individual income tax: deductions; deduction for net capital gains from the sale of certain agricultural property and assets; provide for. Amends sec. 30 of 1967 PA 281 (MCL 206.30) & adds sec. 30g.",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -118,7 +118,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 206.30",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6499",

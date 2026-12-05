@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6494",
-  "title": "Courts: other; early childhood court system; provide for.",
+  "title": "Courts: other; early childhood court system; provide for. Amends secs. 1099aa, 1099bb, 1099dd, 1099ee, 1099ff & 1099hh of 1961 PA 236 (MCL 600.1099aa et seq.) & adds sec. 1099mm.",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -94,7 +94,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 600.1099aa",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6494",

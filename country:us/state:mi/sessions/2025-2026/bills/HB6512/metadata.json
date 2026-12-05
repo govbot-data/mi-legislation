@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6512",
-  "title": "State finance: budgets; budget prepared for a previous fiscal year; prohibit the legislature from using to prepare a new budget.",
+  "title": "State finance: budgets; budget prepared for a previous fiscal year; prohibit the legislature from using to prepare a new budget. Amends 1984 PA 431 (MCL 18.1101 - 18.1594) by adding sec. 456.",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -94,7 +94,24 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 18.1101",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 18.1594",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6512",

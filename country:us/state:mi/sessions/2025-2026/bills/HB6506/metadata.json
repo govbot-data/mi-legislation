@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6506",
-  "title": "Corrections: employees; certain annual training for state correctional officers; require.  TIE BAR WITH: HB 6502'26",
+  "title": "Corrections: employees; certain annual training for state correctional officers; require. Amends sec. 9 of 1982 PA 415 (MCL 791.509).  TIE BAR WITH: HB 6502'26",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -126,7 +126,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 791.509",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6506",

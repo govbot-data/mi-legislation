@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6515",
-  "title": "Torts: liability; duty of hotels to protect guests from certain harm; provide for.  TIE BAR WITH: HB 6514'26",
+  "title": "Torts: liability; duty of hotels to protect guests from certain harm; provide for. Amends title & sec. 16 of 1913 PA 188 (MCL 427.1 - 427.15).  TIE BAR WITH: HB 6514'26",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -110,7 +110,24 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 427.1",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 427.15",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6515",

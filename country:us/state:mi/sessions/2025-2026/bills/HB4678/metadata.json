@@ -332,6 +332,18 @@
       "_processing": {
         "log_file_created": "2026-12-01T23:31:40Z"
       }
+    },
+    {
+      "description": "presented to the Governor 12/08/2026 09:56 AM",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-08T17:05:26Z"
+      }
     }
   ],
   "sponsorships": [
@@ -635,7 +647,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-01T23:31:40Z",
+    "logs_latest_update": "2026-12-08T17:05:26Z",
     "text_extraction_latest_update": "2026-12-01T23:33:05.370884Z"
   }
 }

@@ -158,6 +158,28 @@
       "_processing": {
         "log_file_created": "2026-12-03T04:44:12Z"
       }
+    },
+    {
+      "description": "PASSED BY HOUSE WITH IMMEDIATE EFFECT",
+      "date": "2026-12-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-09T19:28:27Z"
+      }
+    },
+    {
+      "description": "REFERRED TO COMMITTEE ON HOUSING AND HUMAN SERVICES",
+      "date": "2026-12-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-09T19:28:27Z"
+      }
     }
   ],
   "sponsorships": [
@@ -342,7 +364,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-03T04:44:12Z",
+    "logs_latest_update": "2026-12-09T19:28:27Z",
     "text_extraction_latest_update": "2026-12-03T04:45:23.506595Z"
   }
 }

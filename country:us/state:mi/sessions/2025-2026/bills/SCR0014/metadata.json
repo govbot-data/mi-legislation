@@ -177,12 +177,12 @@
     },
     {
       "description": "ROLL CALL: ROLL CALL # 167 YEAS 33 NAYS 1 EXCUSED 4 NOT VOTING 0",
-      "date": "2026-07-03",
+      "date": "2026-07-01",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-21T18:55:38Z"
+        "log_file_created": "2026-12-09T19:28:28Z"
       }
     }
   ],
@@ -333,7 +333,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:55:38Z",
+    "logs_latest_update": "2026-12-09T19:28:28Z",
     "text_extraction_latest_update": "2026-07-21T22:29:44.958227Z"
   }
 }

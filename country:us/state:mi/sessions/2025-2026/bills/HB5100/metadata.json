@@ -160,6 +160,28 @@
       "_processing": {
         "log_file_created": "2026-12-03T04:44:10Z"
       }
+    },
+    {
+      "description": "RULES SUSPENDED",
+      "date": "2026-12-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-09T19:28:29Z"
+      }
+    },
+    {
+      "description": "REFERRED TO COMMITTEE OF THE WHOLE",
+      "date": "2026-12-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-09T19:28:29Z"
+      }
     }
   ],
   "sponsorships": [
@@ -248,6 +270,21 @@
   ],
   "documents": [
     {
+      "note": "SUMMARY OF HOUSE PASSED BILL IN COMMITTEE (Date Completed: 12-9-26)",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/Senate/pdf/2025-SFA-5099-L.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/Senate/htm/2025-SFA-5099-L.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Summary as Introduced (4/29/2026)",
       "links": [
         {
@@ -305,7 +342,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-03T04:44:10Z",
+    "logs_latest_update": "2026-12-09T19:28:29Z",
     "text_extraction_latest_update": "2026-12-03T04:45:04.684515Z"
   }
 }

@@ -26,6 +26,28 @@
       "_processing": {
         "log_file_created": "2026-12-08T17:05:24Z"
       }
+    },
+    {
+      "description": "RULES SUSPENDED",
+      "date": "2026-12-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-09T19:28:29Z"
+      }
+    },
+    {
+      "description": "ADOPTED",
+      "date": "2026-12-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-09T19:28:29Z"
+      }
     }
   ],
   "sponsorships": [
@@ -54,6 +76,36 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Senate Adopted Resolution",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/resolutionadopted/Senate/pdf/2026-SAR-0148.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/resolutionadopted/Senate/htm/2026-SAR-0148.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Senate Enrolled Resolution",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/resolutionenrolled/Senate/pdf/2026-SER-0148.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/resolutionenrolled/Senate/htm/2026-SER-0148.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -72,7 +124,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-08T17:05:24Z",
+    "logs_latest_update": "2026-12-09T19:28:29Z",
     "text_extraction_latest_update": "2026-12-08T17:06:32.325576Z"
   }
 }

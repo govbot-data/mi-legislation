@@ -264,15 +264,12 @@
     },
     {
       "description": "PASSED; GIVEN IMMEDIATE EFFECT ROLL CALL # 293 YEAS 31 NAYS 0 EXCUSED 6 NOT VOTING 0",
-      "date": "2025-12-02",
+      "date": "2025-10-30",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "passage"
       ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:55:35Z"
-      }
+      "related_entities": []
     },
     {
       "description": "TITLE AMENDED",
@@ -430,22 +427,22 @@
     },
     {
       "description": "ROLL CALL: ROLL CALL # 302 YEAS 35 NAYS 0 EXCUSED 2 NOT VOTING 0",
-      "date": "2025-12-02",
+      "date": "2025-11-13",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-21T18:55:35Z"
+        "log_file_created": "2026-12-09T19:28:29Z"
       }
     },
     {
       "description": "GIVEN IMMEDIATE EFFECT",
-      "date": "2025-12-02",
+      "date": "2025-11-13",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-21T18:55:35Z"
+        "log_file_created": "2026-12-09T19:28:29Z"
       }
     },
     {
@@ -1036,7 +1033,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:55:35Z",
+    "logs_latest_update": "2026-12-09T19:28:29Z",
     "text_extraction_latest_update": "2026-07-21T22:07:15.944731Z"
   }
 }

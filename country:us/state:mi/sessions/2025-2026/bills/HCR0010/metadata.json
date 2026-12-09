@@ -41,14 +41,26 @@
     },
     {
       "description": "RECEIVED FROM HOUSE",
-      "date": "2026-11-12",
+      "date": "2026-12-08",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-11-27T21:28:49Z"
+        "log_file_created": "2026-12-09T19:28:28Z"
+      }
+    },
+    {
+      "description": "REFERRED TO COMMITTEE ON GOVERNMENT OPERATIONS",
+      "date": "2026-12-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-09T19:28:28Z"
       }
     }
   ],
@@ -111,7 +123,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T21:28:49Z",
+    "logs_latest_update": "2026-12-09T19:28:28Z",
     "text_extraction_latest_update": "2026-11-27T21:31:58.345040Z"
   }
 }

@@ -43,33 +43,33 @@
     },
     {
       "description": "SENATE CO-SPONSOR(S) NAMED: EDWARD MCBROOM",
-      "date": "2026-06-30",
+      "date": "2025-02-19",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": []
     },
     {
       "description": "REPORTED FAVORABLY WITHOUT AMENDMENT 5/1/2025",
-      "date": "2025-05-01",
+      "date": "2025-05-06",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "committee-passage"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-21T18:55:40Z"
+        "log_file_created": "2026-12-09T19:28:28Z"
       }
     },
     {
       "description": "REFERRED TO COMMITTEE OF THE WHOLE",
-      "date": "2025-05-01",
+      "date": "2025-05-06",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-21T18:55:40Z"
+        "log_file_created": "2026-12-09T19:28:28Z"
       }
     },
     {
@@ -96,7 +96,7 @@
     },
     {
       "description": "PASSED ROLL CALL # 139 YEAS 23 NAYS 11 EXCUSED 3 NOT VOTING 0",
-      "date": "2025-05-21",
+      "date": "2025-05-20",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "passage"
@@ -294,7 +294,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:55:40Z",
+    "logs_latest_update": "2026-12-09T19:28:28Z",
     "text_extraction_latest_update": "2026-07-21T20:09:43.504650Z"
   }
 }

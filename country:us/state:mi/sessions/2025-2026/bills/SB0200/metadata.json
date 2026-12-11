@@ -89,12 +89,10 @@
       }
     },
     {
-      "description": "AMENDMENT(S) ADOPTED",
+      "description": "SUBSTITUTE (S-1) ADOPTED",
       "date": "2026-12-09",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "amendment-passage"
-      ],
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-10T21:18:08Z"
@@ -153,6 +151,17 @@
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Substitute (S-1)",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-SCVBS-0200-0J178.pdf",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Senate Introduced Bill",
       "links": [
@@ -229,6 +238,17 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Summary as Passed by the Senate (12/11/2026)",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-0200-69HWBZT2.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [
@@ -255,7 +275,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-10T21:18:08Z",
+    "logs_latest_update": "2026-12-11T22:30:55Z",
     "text_extraction_latest_update": "2026-12-10T21:19:54.570893Z"
   }
 }

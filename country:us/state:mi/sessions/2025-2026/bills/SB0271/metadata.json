@@ -43,26 +43,26 @@
     },
     {
       "description": "REPORTED FAVORABLY WITH SUBSTITUTE (S-1) 12/9/2026",
-      "date": "2026-12-09",
+      "date": "2026-12-15",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "committee-passage"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-09T19:28:28Z"
+        "log_file_created": "2026-12-11T22:30:54Z"
       }
     },
     {
       "description": "REFERRED TO COMMITTEE OF THE WHOLE WITH SUBSTITUTE (S-1)",
-      "date": "2026-12-09",
+      "date": "2026-12-15",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-09T19:28:28Z"
+        "log_file_created": "2026-12-11T22:30:54Z"
       }
     }
   ],
@@ -188,7 +188,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-09T19:28:28Z",
+    "logs_latest_update": "2026-12-11T22:30:54Z",
     "text_extraction_latest_update": "2026-12-09T19:30:30.982122Z"
   }
 }
